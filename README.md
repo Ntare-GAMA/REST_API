@@ -1,4 +1,4 @@
-# Rest API with JSON — Unity Player Data Viewer
+# Rest API with JSON ; Unity Player Data Viewer
 
 A Unity application that fetches player data from a remote JSON API,
 deserializes it into C# objects, and displays it through a structured,
