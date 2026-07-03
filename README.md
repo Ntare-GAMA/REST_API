@@ -11,7 +11,7 @@ a player's stats and inventory, and renders it inside Unity's UI system.
 Data can be refreshed on demand, and the inventory list supports sorting
 and filtering.
 
-**API Source:** `([https://api.jsonbin.io/v3/b/6686a992e41b4d34e40d06fa])`
+**API Source:** `(https://api.jsonbin.io/v3/b/6686a992e41b4d34e40d06fa)`
 
 ## Features
 
